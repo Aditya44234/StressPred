@@ -1,0 +1,177 @@
+.prediction-result {
+  background: white;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  margin-bottom: 2rem;
+  animation: slideUp 0.5s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.result-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.result-header h2 {
+  font-size: 1.8rem;
+  color: #1f2937;
+}
+
+.reset-button {
+  background: #f3f4f6;
+  color: #6b7280;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 500;
+}
+
+.reset-button:hover {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.stress-level-card {
+  background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  border: 1px solid #e2e8f0;
+}
+
+.stress-indicator {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.stress-emoji {
+  font-size: 3rem;
+}
+
+.stress-info {
+  flex: 1;
+}
+
+.stress-info h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.stress-bar {
+  width: 100%;
+  height: 12px;
+  background: #e5e7eb;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.stress-fill {
+  height: 100%;
+  transition: width 1s ease-out;
+  border-radius: 6px;
+}
+
+.stress-score {
+  color: #6b7280;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.suggestions-section {
+  margin-top: 2rem;
+}
+
+.suggestions-section h3 {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+  color: #1f2937;
+}
+
+.suggestions-list {
+  list-style: none;
+  display: grid;
+  gap: 1rem;
+}
+
+.suggestion-item {
+  background: #f0f9ff;
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  border-left: 4px solid #3b82f6;
+  transition: all 0.2s;
+}
+
+.suggestion-item:hover {
+  background: #dbeafe;
+  transform: translateX(4px);
+}
+
+.suggestion-icon {
+  font-size: 1rem;
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .result-header {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
+  
+  .stress-indicator {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+  
+  .stress-emoji {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .prediction-result {
+    padding: 1.5rem;
+  }
+  
+  .result-header h2 {
+    font-size: 1.5rem;
+  }
+  
+  .stress-level-card {
+    padding: 1.5rem;
+  }
+  
+  .suggestion-item {
+    padding: 1rem;
+    flex-direction: column;
+    text-align: center;
+    gap: 0.5rem;
+  }
+}
